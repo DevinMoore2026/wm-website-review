@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>柔性供暖整体方案 · OEM/ODM 床品成分集成 | WarmManHeating × VineHeat™</title>
+  <meta name="description" content="VineHeat PTC-Circ™ ±0.3°C 精准恒温 / 4 阶段智能睡眠温度算法 / 节能 40% / 联名成分品牌赋能。适用于高端床品与家纺 OEM/ODM 采购集成。" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Timeline (bedding-specific) */
+    .tl { position: relative; margin: 44px 0 34px; }
+    .tl__track {
+      position: relative; height: 260px; background: transparent;
+      margin: 0 100px;
+    }
+    .tl__track::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 50%;
+      height: 2px;
+      background: var(--divider);
+      transform: translateY(-50%);
+    }
+    .tl__fill {
+      position: absolute; left: 0; top: 50%;
+      width: 100%; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent));
+      transform: translateY(-50%);
+    }
+    .tl__nodes {
+      position: absolute; inset: 0;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .tl__node {
+      width: 12px; height: 12px; border-radius: 50%;
+      background: var(--bg); border: 2px solid var(--accent);
+      position: relative; flex-shrink: 0;
+    }
+    .tl__node::after {
+      content: ''; position: absolute; inset: 2px;
+      background: var(--accent); border-radius: 50%;
+    }
+    .tl__phase {
+      position: absolute; width: 180px; text-align: center;
+      z-index: 2;
+    }
+    .tl__phase .pt {
+      font-family: var(--f-mono); color: var(--accent);
+      font-size: 10px; letter-spacing: .2em;
+    }
+    .tl__phase h5 { color: var(--white); font-size: 13px; font-weight: 600; margin: 5px 0 3px; }
+    .tl__phase p  { font-size: 11px; color: var(--muted); line-height: 1.5; }
+    .tl__phase--top { bottom: 34px; }
+    .tl__phase--bot { top: 34px; }
+
+    @media (max-width: 768px) {
+      .tl__track { display: none; }
+      .tl__nodes { flex-direction: column; align-items: flex-start; gap: 20px; }
+      .tl__phase { position: static !important; transform: none !important;
+        text-align: left; width: 100%; }
+      .tl { margin: 28px 0 32px; }
+    }
+  </style>
+</head>
+<body data-page="b2b" data-nav-key="bedding" style="padding-top:var(--nav-h)">
+  <div id="site-nav"></div>
+
+  <!-- ══════════════════════════
+       S1 · PRECISION COMPARISON
+       ══════════════════════════ -->
+  <section class="section">
+    <div class="container">
+      <div class="sec-label fade-up">01 / 03 &nbsp; 精密温控集成 · OEM/ODM</div>
+
+      <div class="container--narrow fade-up" style="margin:0 0 40px">
+        <h2 class="t-h2" style="margin-bottom:14px">赋能高端床品品牌 · 10× 温控精度成分集成</h2>
+        <p class="t-body">为高端床垫与家纺品牌提供核心热管理成分集成。依托 <strong style="color:#fff">TC Bio-Heating Lab 生理学数据库</strong>，精准集成实现纺织品表面温度锁定在 <strong style="color:var(--accent)">32–34°C</strong> 皮肤入睡黄金温区。适用于高端床品 OEM / ODM 采购集成。</p>
+        <p class="t-body" style="margin-top:12px;color:#666;font-size:13px">⚠ 重要声明：霍曼人智能供暖严格定位为加热元件与线材原材料供应商，<strong style="color:#555">不生产消费端电热毯成品</strong>，与床品品牌合作伙伴之间无渠道竞争关系。</p>
+      </div>
+
+      <div class="temp-grid fade-up">
+        <!-- Legacy -->
+        <div class="temp-card">
+          <span class="temp-card__badge badge--bad">传统方案 · 锯齿热曲线</span>
+          <h4>传统开关式电热毯</h4>
+          <svg viewBox="0 0 400 120" preserveAspectRatio="none">
+            <g stroke="#1a1a1a"><line x1="0" y1="24" x2="400" y2="24"/><line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="96" x2="400" y2="96"/></g>
+            <text x="6" y="21" fill="#333" font-size="8" font-family="JetBrains Mono">48°C</text>
+            <text x="6" y="57" fill="#333" font-size="8" font-family="JetBrains Mono">38°C</text>
+            <text x="6" y="93" fill="#333" font-size="8" font-family="JetBrains Mono">28°C</text>
+            <polyline fill="none" stroke="#ff5722" stroke-width="2"
+              points="0,100 18,24 36,96 54,18 72,100 90,22 108,96 126,16 144,100 162,20 180,95 198,18 216,100 234,24 252,96 270,16 288,100 306,24 324,96 342,18 360,100 378,22 400,98"/>
+            <line x1="0" y1="34" x2="400" y2="34" stroke="#ff5722" stroke-dasharray="3 3" stroke-width=".7" opacity=".5"/>
+            <text x="300" y="30" fill="#ff5722" font-size="8" font-family="JetBrains Mono">危险 &gt;45°C</text>
+          </svg>
+          <div class="temp-card__metric">
+            <div><div class="metric-v bad">±15°C</div><div class="metric-l">表面温差</div></div>
+            <div style="text-align:right"><div class="metric-v bad" style="font-size:20px">3–5°C</div><div class="metric-l">环境温度波动</div></div>
+          </div>
+        </div>
+        <!-- VineHeat -->
+        <div class="temp-card">
+          <span class="temp-card__badge badge--good">VineHeat PTC-Circ™ · 10× 精密控温</span>
+          <h4>VineHeat PTC-Circ™ 自适应变频</h4>
+          <svg viewBox="0 0 400 120" preserveAspectRatio="none">
+            <defs><linearGradient id="vhg2" x1="0" x2="1" y1="0" y2="0"><stop offset="0%" stop-color="#FF6600" stop-opacity="0"/><stop offset="20%" stop-color="#FF6600" stop-opacity="1"/></linearGradient></defs>
+            <g stroke="#1a1a1a"><line x1="0" y1="24" x2="400" y2="24"/><line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="96" x2="400" y2="96"/></g>
+            <text x="6" y="21" fill="#333" font-size="8" font-family="JetBrains Mono">48°C</text>
+            <text x="6" y="57" fill="#333" font-size="8" font-family="JetBrains Mono">38°C</text>
+            <text x="6" y="93" fill="#333" font-size="8" font-family="JetBrains Mono">28°C</text>
+            <polyline fill="none" stroke="url(#vhg2)" stroke-width="2.4"
+              points="0,105 28,105 40,58 60,55 80,57 120,56 180,57 240,56 300,57 360,56 400,57"/>
+            <rect x="38" y="52" width="362" height="8" fill="#FF6600" opacity=".07"/>
+            <text x="56" y="48" fill="#FF6600" font-size="8" font-family="JetBrains Mono">±0.3°C 微幅波动</text>
+          </svg>
+          <div class="temp-card__metric">
+            <div><div class="metric-v good">±0.3°C</div><div class="metric-l">表面温差</div></div>
+            <div style="text-align:right"><div class="metric-v good" style="font-size:20px">10×</div><div class="metric-l">精度跃升</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════
+       S2 · 24H SMART SLEEP TIMELINE
+       ══════════════════════════ -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="sec-label fade-up">02 / 03 &nbsp; 智能睡眠算法 · 4 阶段</div>
+
+      <div class="container--narrow fade-up" style="margin:0 0 36px">
+        <h2 class="t-h2" style="margin-bottom:14px">全周期智能睡眠 · 4 阶段自适应温度算法</h2>
+        <p class="t-body">VineHeat 核心自适应算法精准对齐人体昼夜节律 — 入睡 · 恒温 · 深睡 · 唤醒四阶段全自动切换，无需用户手动调节。</p>
+      </div>
+
+      <div class="tl fade-up">
+        <div class="tl__track">
+          <div class="tl__fill"></div>
+          <div class="tl__nodes">
+            <div class="tl__node">
+              <div class="tl__phase tl__phase--top" style="left:-80px">
+                <div class="pt">阶段 01 · 22:00</div>
+                <h5>入睡准备期</h5>
+                <p>快速升温至 32 → 34°C，全身肌肉放松，加速入眠。</p>
+              </div>
+            </div>
+            <div class="tl__node">
+              <div class="tl__phase tl__phase--bot" style="left:-80px">
+                <div class="pt">阶段 02 · 00:00</div>
+                <h5>恒温平衡期</h5>
+                <p>33°C ± 0.3°C 精准恒温，分区独立调节。</p>
+              </div>
+            </div>
+            <div class="tl__node">
+              <div class="tl__phase tl__phase--top" style="left:-80px">
+                <div class="pt">阶段 03 · 03:00</div>
+                <h5>深睡午夜期</h5>
+                <p>微调降温至 32°C ± 0.3°C，防止燥热踢被。</p>
+              </div>
+            </div>
+            <div class="tl__node">
+              <div class="tl__phase tl__phase--bot" style="left:-80px">
+                <div class="pt">阶段 04 · 07:00</div>
+                <h5>自然唤醒期</h5>
+                <p>适度回温至 33 → 34°C，温暖起床体感。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Temp curve -->
+      <div style="background:var(--bg-card);border:1px solid var(--divider);padding:24px 28px;margin-top:24px" class="fade-up">
+        <div style="display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;color:var(--muted);margin-bottom:12px">
+          <span>表面温度 °C</span><span>NREM 深睡优化曲线</span>
+        </div>
+        <svg viewBox="0 0 800 120" preserveAspectRatio="none" style="width:100%;height:120px">
+          <defs><linearGradient id="tg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FF6600"/><stop offset="1" stop-color="#FF6600" stop-opacity="0"/></linearGradient></defs>
+          <g stroke="#1a1a1a"><line x1="0" y1="30" x2="800" y2="30"/><line x1="0" y1="60" x2="800" y2="60"/><line x1="0" y1="90" x2="800" y2="90"/></g>
+          <text x="4" y="28" fill="#333" font-size="8" font-family="JetBrains Mono">36°</text>
+          <text x="4" y="58" fill="#333" font-size="8" font-family="JetBrains Mono">33°</text>
+          <text x="4" y="88" fill="#333" font-size="8" font-family="JetBrains Mono">30°</text>
+          <path d="M 0 108 L 60 42 L 200 48 L 360 60 L 520 72 L 640 64 L 800 52"
+                fill="none" stroke="#FF6600" stroke-width="2.4"/>
+          <path d="M 0 108 L 60 42 L 200 48 L 360 60 L 520 72 L 640 64 L 800 52 L 800 120 L 0 120 Z"
+                fill="url(#tg)" opacity=".2"/>
+        </svg>
+        <div style="display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:9px;letter-spacing:.2em;color:#444;margin-top:8px">
+          <span>22:00</span><span>00:00</span><span>02:00</span><span>04:00</span><span>06:00</span><span>08:00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════
+       S3 · ESG + CO-BRAND
+       ══════════════════════════ -->
+  <section class="section">
+    <div class="container">
+      <div class="sec-label fade-up">03 / 03 &nbsp; 绿色供应链 · 成分品牌联名</div>
+
+      <div class="grid-2 fade-up" style="align-items:stretch">
+        <!-- Energy card -->
+        <div class="energy-card">
+          <h4>低碳变频能效曲线</h4>
+          <div class="sub">ESG 绿色制造</div>
+          <svg viewBox="0 0 400 160" preserveAspectRatio="none">
+            <defs><linearGradient id="eg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FF6600"/><stop offset="1" stop-color="#FF6600" stop-opacity="0"/></linearGradient></defs>
+            <g stroke="#1a1a1a"><line x1="0" y1="40" x2="400" y2="40"/><line x1="0" y1="80" x2="400" y2="80"/><line x1="0" y1="120" x2="400" y2="120"/></g>
+            <text x="4" y="38" fill="#333" font-size="8" font-family="JetBrains Mono">100W</text>
+            <text x="4" y="78" fill="#333" font-size="8" font-family="JetBrains Mono">60W</text>
+            <text x="4" y="118" fill="#333" font-size="8" font-family="JetBrains Mono">20W</text>
+            <polyline fill="none" stroke="#ff5722" stroke-dasharray="4 3" stroke-width="1.5"
+              points="0,145 30,44 70,40 120,40 180,40 240,42 300,40 360,41 400,40"/>
+            <text x="320" y="36" fill="#ff5722" font-size="8" font-family="JetBrains Mono">传统方案</text>
+            <polyline fill="none" stroke="#FF6600" stroke-width="2.4"
+              points="0,145 30,44 55,40 90,78 150,108 200,116 280,118 360,117 400,118"/>
+            <path d="M 0 145 L 30 44 L 55 40 L 90 78 L 150 108 L 200 116 L 280 118 L 360 117 L 400 118 L 400 160 L 0 160 Z"
+              fill="url(#eg)" opacity=".2"/>
+            <text x="300" y="112" fill="#FF6600" font-size="8" font-family="JetBrains Mono">VINEHEAT</text>
+          </svg>
+          <div class="energy-stats">
+            <div><div class="v"><span data-counter data-target="40">0</span>%</div><div class="l">节能节省</div></div>
+            <div><div class="v"><span data-counter data-target="0.3" data-decimals="1">0</span><span style="font-size:14px;color:var(--body)">kWh</span></div><div class="l">8H 整夜耗电</div></div>
+            <div><div class="v">ESG A+</div><div class="l">绿色采购认证</div></div>
+          </div>
+        </div>
+
+        <!-- Co-brand card -->
+        <div style="background:var(--bg-card);border:1px solid var(--divider);padding:28px;display:flex;flex-direction:column">
+          <h4 class="t-h3" style="margin-bottom:4px">成分品牌联名引擎</h4>
+          <p style="font-family:var(--f-mono);font-size:10px;color:var(--muted);letter-spacing:.12em;margin-bottom:20px">核心技术支持 · VineHeat™ PTC-Circ™</p>
+
+          <div class="hangtag-grid" style="flex:1">
+            <div class="hangtag">
+              <div class="hangtag__brand">PREMIUM BEDDING CO.</div>
+              <div class="hangtag__name">高端羽绒暖冬四件套</div>
+              <div class="hangtag__pwby">核心技术支持<strong>VineHeat™ PTC-Circ™</strong></div>
+            </div>
+            <div class="hangtag">
+              <div class="hangtag__brand">LUXURY MATTRESS BRAND</div>
+              <div class="hangtag__name">智能温感记忆棉床垫</div>
+              <div class="hangtag__pwby">核心技术支持<strong>VineHeat™ PTC-Circ™</strong></div>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:0;margin-top:20px;border:1px solid var(--divider)">
+            <div style="flex:1;padding:14px 16px;border-right:1px solid var(--divider)">
+              <div style="font-family:var(--f-mono);color:var(--accent);font-size:9px;letter-spacing:.2em;margin-bottom:4px">支柱 01</div>
+              <span style="font-size:12px;color:var(--white)">核心线材精密供应</span>
+            </div>
+            <div style="flex:1;padding:14px 16px;border-right:1px solid var(--divider)">
+              <div style="font-family:var(--f-mono);color:var(--accent);font-size:9px;letter-spacing:.2em;margin-bottom:4px">支柱 02</div>
+              <span style="font-size:12px;color:var(--white)">结构排线方案设计</span>
+            </div>
+            <div style="flex:1;padding:14px 16px">
+              <div style="font-family:var(--f-mono);color:var(--accent);font-size:9px;letter-spacing:.2em;margin-bottom:4px">支柱 03</div>
+              <span style="font-size:12px;color:var(--white)">科技标签联合背书</span>
+            </div>
+          </div>
+
+          <a href="contact.html#b2b" class="btn btn--orange" style="margin-top:20px">
+            申请联名集成蓝图 <span class="arr">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="js/partials.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/i18n.js"></script>
+</body>
+</html>
